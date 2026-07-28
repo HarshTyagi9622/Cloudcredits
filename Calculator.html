@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Arithmetic Calculator</title>
+    <style>
+        body {
+            background-color: black;
+            color: aliceblue;
+
+        }
+
+        .calculator {
+            height: 600px;
+            background-color: rgba(17, 22, 24, 0.682);
+            margin-top: 10px;
+            width: 25%;
+            margin: auto;
+            gap: 10px;
+
+
+            /* background-image: url("./wp3006080.jpg"); */
+
+        }
+
+        #display{
+            background-color: rgba(240, 248, 255, 0.941);
+            color: black;
+            height: 80px;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            font-size: 2rem;
+
+            width: 90%;
+            margin: auto;
+            border: 2px solid rgba(234, 36, 115, 0.066);
+            border-radius: 1%;
+
+            gap: 10px;
+
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            height: 450px;
+            width: 80%;
+            gap: 12px;
+            margin: auto;
+            margin-top: 4rem;
+
+
+        }
+
+        .buttons .Calculator_buttons {
+            height: 70px;
+            width: 65px;
+            background-color: black;
+
+            color: aliceblue;
+            /* padding: 10px; */
+            border-radius: 50%;
+            font-size: 30px;
+        }
+
+        .calculator .result .answer {
+            text-align: end;
+            font-size: 55px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgba(0, 0, 0, 0.464);
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Arithmetic Calculator</h1>
+
+    <div class="calculator">
+
+        <!-- Input  -->
+        <input type="text" name="" id="display">
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+            <button class="Calculator_buttons" id="AC" onclick="cleardisplay()">AC</button>
+            <button class="Calculator_buttons" id="percentage"  onclick="appendvalue('%')">%</button>
+            <button class="Calculator_buttons" id="delete" onclick="deletelast()">Del</button>
+
+            <button class="Calculator_buttons" id="divide" onclick="appendvalue('/')">/</button>
+
+            <button class="Calculator_buttons"  onclick="appendvalue('7')"> 7</button>
+            <button class="Calculator_buttons" onclick="appendvalue('8')">8</button8>
+                <button class="Calculator_buttons" onclick="appendvalue('9')">9</button>
+                <button class="Calculator_buttons" onclick="appendvalue('*')">x</button>
+
+                <button class="Calculator_buttons" onclick="appendvalue('4')">4</button>
+                <button class="Calculator_buttons" onclick="appendvalue('5')">5</button>
+                <button class="Calculator_buttons" onclick="appendvalue('6')">6</button>
+                <button class="Calculator_buttons" onclick="appendvalue('-')">-</button>
+
+                <button class="Calculator_buttons" onclick="appendvalue('1')">1</button>
+                <button class="Calculator_buttons" onclick="appendvalue('2')">2</button>
+                <button class="Calculator_buttons" onclick="appendvalue('3')">3</button>
+
+
+                <button class="Calculator_buttons" onclick="appendvalue('+')">+</button>
+
+                <button class="Calculator_buttons" onclick="appendvalue('00')">00</button>
+
+                <button class="Calculator_buttons" onclick="appendvalue('0')">0</button>
+
+                <button class="Calculator_buttons" onclick="appendvalue('.')">.</button>
+
+                <button class="Calculator_buttons" onclick="calculate()">=</button>
+
+        </div>
+
+
+    
+
+
+
+    </div>
+
+    <script src="./Calculator.js"></script>
+
+</body>
+
+</html>
